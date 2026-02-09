@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="./styles/main.css">
+    <script src="./scripts/scripts.js"></script>
+</head>
+
+<body>
+<!--Navbar header-->
+    <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    
+    <div class="text-center d-flex flex-row justify-content-start">
+    <a class="navbar-brand my-4 mx-4" href="#">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-car-front-fill" viewBox="0 0 16 16">
+  <path d="M2.52 3.515A2.5 2.5 0 0 1 4.82 2h6.362c1 0 1.904.596 2.298 1.515l.792 1.848c.075.175.21.319.38.404.5.25.855.715.965 1.262l.335 1.679q.05.242.049.49v.413c0 .814-.39 1.543-1 1.997V13.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1.338c-1.292.048-2.745.088-4 .088s-2.708-.04-4-.088V13.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1.892c-.61-.454-1-1.183-1-1.997v-.413a2.5 2.5 0 0 1 .049-.49l.335-1.68c.11-.546.465-1.012.964-1.261a.8.8 0 0 0 .381-.404l.792-1.848ZM3 10a1 1 0 1 0 0-2 1 1 0 0 0 0 2m10 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2M6 8a1 1 0 0 0 0 2h4a1 1 0 1 0 0-2zM2.906 5.189a.51.51 0 0 0 .497.731c.91-.073 3.35-.17 4.597-.17s3.688.097 4.597.17a.51.51 0 0 0 .497-.731l-.956-1.913A.5.5 0 0 0 11.691 3H4.309a.5.5 0 0 0-.447.276L2.906 5.19Z"/>
+</svg>
+    </a>
+    <p class="text-uppercase fw-bold my-4 font-monospace fs-3">Car service</p>
+</div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1">
+            <li class="nav-item">
+                 <button id="theme-toggle-btn" class="nav-link  " onclick="toggleTheme()">
+                            🌙
+                        </button>
+                </li> 
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#aboutus">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#ourproj">Our projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#ourservice">Our servises</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#contacts">Contacts</a>
+          </li>
+          
+        </ul>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+
+    <!--Description-->
+<div class=" text-center my-4 py-4 px-3">
+    <h1 id="aboutus" class="display-3 fw-bold"> About us</h1>
+    <div>
+        <img class="col-6 rounded mb-2" src="./assets/evo13.jpg" alt="evolution 6">
+        </div>
+
+        <h2 class="display-4 mb-2 fs-3">What our company do</h2>
+        <div class="col-lg-6 mx-auto">
+            
+    <p class="lead mb-3">Our service is a trusted auto service center focused on quality repairs and reliable vehicle maintenance. Our experienced technicians use modern equipment to keep your car safe and running smoothly.
+
+We value honesty, fair pricing, and professional service, 
+ensuring every customer receives clear explanations and dependable results. Your vehicle is in good hands with us.</p>
+</div>
+    </div>
+
+    
+   <!--Carusel--> 
+<div id="carouselExampleCaptions" class="carousel slide col-6 mx-auto mb-3 py-3 px-2">
+    <h1 id="ourproj" class="display-3 fw-bold text-center mb-3"> Our projects </h1>
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active ">
+      <img src="./assets/civic2.png" class="d-block w-100 rounded" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 >Honda Civic</h5>
+        <p>Engine diagnostics and performance tuning to keep your car powerful, reliable, and running at its best.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/porshe.webp" class="d-block w-100 rounded" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 class="text-white">Porshe 911</h5>
+        <p class="text-white">A premium project completed by our team — performance tuning, suspension setup, 
+            and fine detailing to achieve perfect balance between power, handling, and style.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/bmw.png" class="d-block w-100 rounded" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 class="text-white">BMW M3 E36</h5>
+        <p class="text-white">A custom project by our team, featuring suspension tuning, 
+            wheel fitment, and exterior refinement for a bold and aggressive street look.</p>
+      </div>
+    </div>
+     <div class="carousel-item">
+      <img src="./assets/supra.jpg" class="d-block w-100 rounded" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 class="text-white">Toyota Supra</h5>
+        <p >One of our custom projects, 
+          designed for confident handling and a strong road presence.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!--Cards-->
+<div class="container p-5">
+  <h1 id="ourservice" class="display-3 fw-bold text-center mb-4 "> Our servises </h1>
+<div class="row justify-content-center g-4">
+  <div class="col-12 col-md-6 col-lg-4">
+<div class="card " style="width: 18rem; height: 32rem;">
+  <img src="./assets/maslo.jpg" class="card-img-top" alt="Oil change">
+  <div class="card-body">
+    <h5 class="card-title">Oil Change & Maintenance</h5>
+    <p class="card-text">Regular oil change and basic maintenance to keep your engine clean, efficient, and protected. 
+      We use quality oils and filters for long engine life.</p>
+  </div>
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Oil change</li>
+    <li class="list-group-item">Base maintenance</li>
+    <li class="list-group-item">High quality filters and oil</li>
+  </ul>
+  </div>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card " style="width: 18rem; height: 32rem;">
+  <img src="./assets/non1.webp" class="card-img-top" alt="Oil change">
+  <div class="card-body">
+    <h5 class="card-title">Vehicle Diagnostics</h5>
+    <p class="card-text">Professional computer diagnostics to quickly identify issues and prevent costly repairs. 
+      Accurate analysis using modern diagnostic equipment.</p>
+  </div>
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Computer diagnostic</li>
+    <li class="list-group-item">3D Model </li>
+    <li class="list-group-item">Firmware</li>
+  </ul>
+  </div>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card " style="width: 18rem; height: 32rem;">
+  <img src="./assets/service.webp" class="card-img-top" alt="Oil change">
+  <div class="card-body">
+    <h5 class="card-title">Repair & Service Work</h5>
+    <p class="card-text">Comprehensive mechanical repairs and servicing, 
+      from brakes and suspension to engine components. 
+      Reliable solutions you can trust.</p>
+  </div>
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">Engine and shift box maintenance</li>
+    <li class="list-group-item">Suspenshin Repair</li>
+    <li class="list-group-item">Autobody repair</li>
+  </ul>
+  </div>
+  </div>
+  </div>
+ </div>
+  
+<!--Footer-->
+    <div class="container px-3 py-4">
+      <h1 id="contacts" class="display-3 fw-bold text-center mb-4 ">Our contacts </h1>
+        <div class="row p-4">
+          <div class="col-lg-6 col-md-12">
+            <h2 class="fw-bold">
+              <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+  <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+  </svg>
+              228 Naukova St. c. Kharkiv   
+  </h2>
+
+  <ul>
+    <p class="lead">We work:</p>
+    <li class="fs-5">Monday to Friday: 9AM-5PM</li>
+    <li class="fs-5">Saturday: 8AM-1PM</li>
+    <li class="fs-5">Sunday: Closed</li>
+    </ul>
+</div>
+
+<div class="col-lg-6 col-md-12">
+  <div class="row row-cols-3 ">
+    <div class="col-12 col-md-4 d-flex flex-column justify-content-center gap-2">
+     <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+  <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+</svg>
+<h4 class="fw-semibold text-body-emphasis">Phone number</h4>
+<p class="text-body-secondary">(+380)8800 5353535</p>
+</div>
+<div class="col-12  col-md-4 d-flex flex-column justify-content-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+</svg>
+<h4 class="fw-semibold text-body-emphasis">Email</h4>
+<p class="text-body-secondary">serviceemail@gmail.com</p>
+</div>
+<div class="col-12 col-md-4 d-flex flex-column justify-content-center gap-2">
+  <a class="link-body-emphasis text-decoration-none" href="https://github.com/Fantom469">
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+</svg>
+</a>
+<h4 class="fw-semibold text-body-emphasis">My Github</h4>
+</div>
+</div>
+  </div>
+        </div>
+    </div>
+
+<!--Licence container-->
+    <div class="text-center py-4">
+        <div class="container">
+            <p>Все материалы, размещенные на этом сайте, предоставляются на условиях лицензии Creative Commons Zero
+                (CC0), если не указано иное. <a
+                   href="https://creativecommons.org/publicdomain/zero/1.0/deed.ru">подробнее</a>.
+            </p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
